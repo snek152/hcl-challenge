@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Data (ChromaDB persisted, metrics)
+data/
+!data/.gitkeep
+metrics.jsonl
+
+# Model cache
+*.pt
+*.onnx
+~/.cache/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Servo calibration (machine-specific)
+config/servo_calibration.json

@@ -1,0 +1,42 @@
+# LeLamp robot lamp — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Computer vision & perception
+opencv-python-headless>=4.8.0
+mediapipe>=0.10.0
+ultralytics>=8.0.0          # YOLOv8
+
+# Vector memory
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+
+# LLM
+anthropic>=0.34.0
+
+# Speech pipeline
+webrtcvad>=2.0.10
+pyaudio>=0.2.13
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+
+# Audio / media
+pygame>=2.5.0
+
+# Numerics & imaging
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Config, types, CLI
+pydantic>=2.0.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# ── Raspberry Pi hardware only ───────────────────────────────────────────────
+# Uncomment these when deploying to a Pi; leave commented for Mac development.
+# adafruit-circuitpython-pca9685
+# adafruit-circuitpython-motor
+# rpi_ws281x
